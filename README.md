@@ -39,11 +39,11 @@
 
 ### Чекпоинты и видео
 
-- **E0 — Baseline:** [чекпоинт](logs/baseline/model_99.pt) · [видео](logs/baseline/baseline.mp4)
-- **E1 — Num envs 128:** [чекпоинт](logs/num_envs_128/model_99.pt) · [видео](logs/num_envs_128/num_envs_128.mp4)
-- **E2 — Box target ×2:** [чекпоинт](logs/box_target_2/model_99.pt) · [видео](logs/box_target_2/box_target_2.mp4)
-- **E3 — Robot target qpos ×2:** [чекпоинт](logs/robot_target_qpos_2/model_99.pt) · [видео](logs/robot_target_qpos_2/robot_target_qpos_2.mp4)
-- **E4 — Box target ×0:** [чекпоинт](logs/box_target_zero/model_99.pt) · [видео](logs/box_target_zero/box_target_zero.mp4)
+- **E0 — Baseline:** [чекпоинт](logs/baseline/model_99.pt) · 
+- **E1 — Num envs 128:** [чекпоинт](logs/num_envs_128/model_99.pt) 
+- **E2 — Box target ×2:** [чекпоинт](logs/box_target_2/model_99.pt) 
+- **E3 — Robot target qpos ×2:** [чекпоинт](logs/robot_target_qpos_2/model_99.pt) 
+- **E4 — Box target ×0:** [чекпоинт](logs/box_target_zero/model_99.pt) 
 
 ### Наблюдения
 
@@ -100,3 +100,6 @@ python3 inference.py --checkpoint logs/baseline/model_99.pt --episodes 10 --reco
 - `results/experiment_plan.md` — план экспериментов ЛР2.
 - `results/experiment_results_template.csv` — фактические результаты пяти экспериментов ЛР2.
 - `WINDOWS_SETUP.md` — инструкция по настройке Windows.
+
+## Структура
+Результаты можно посмотреть по этой ссылке: https://drive.google.com/drive/folders/15HN4eFIbFEUQ5D8uIBif_JMUlUTH12Ue?usp=drive_link
